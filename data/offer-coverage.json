@@ -1,51 +1,51 @@
 {
   "updatedAt": "2026-10-28T00:51:22.990Z",
   "swiggyDiscovery": {
-    "discovered": 453,
-    "candidates": 373,
-    "matched": 125,
-    "unmatched": 243,
-    "rejectedMatches": 5,
-    "refreshedAt": "2026-11-30T14:07:40.816Z"
+    "discovered": 451,
+    "candidates": 370,
+    "matched": 126,
+    "unmatched": 240,
+    "rejectedMatches": 4,
+    "refreshedAt": "2026-12-01T06:10:03.349Z"
   },
   "districtDiscovery": {
-    "mode": "verified",
+    "mode": "active",
     "discovered": 17883,
-    "candidates": 1394,
-    "matched": 1190,
-    "unmatched": 56,
-    "rejectedMatches": 144,
-    "refreshedAt": "2026-11-25T11:21:46.919Z"
+    "candidates": 595,
+    "matched": 543,
+    "unmatched": 10,
+    "rejectedMatches": 39,
+    "refreshedAt": "2026-12-01T05:51:15.877Z"
   },
   "candidates": 1603,
   "listed": {
-    "district": 1394,
-    "swiggy": 122
+    "district": 1408,
+    "swiggy": 124
   },
   "discovered": {
     "district": 17883,
-    "swiggy": 453
+    "swiggy": 451
   },
   "matched": {
-    "district": 1193,
-    "swiggy": 122,
-    "both": 65
+    "district": 1201,
+    "swiggy": 124,
+    "both": 80
   },
   "active": {
-    "district": 526,
-    "swiggy": 122,
-    "both": 53
+    "district": 535,
+    "swiggy": 124,
+    "both": 69
   },
   "singlePlatform": {
-    "district": 1308,
-    "swiggy": 36
+    "district": 1307,
+    "swiggy": 23
   },
   "unmatched": {
-    "district": 56,
-    "swiggy": 243
+    "district": 10,
+    "swiggy": 240
   },
   "rejectedMatches": {
-    "district": 144,
-    "swiggy": 5
+    "district": 39,
+    "swiggy": 4
   }
 }
