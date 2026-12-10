@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T21:26:59.192Z",
+  "updatedAt": "2026-12-10T09:59:27.758Z",
   "district": [
     {
       "id": "ChIJ68V1WOeZyzsRGbwjHr7a30k",
@@ -397,10 +397,8 @@
       "id": "977395",
       "name": "The Chocolate Room Cafe & Lounge",
       "locality": "Banjara Hills",
-      "lat": 17.41425,
-      "lng": 78.422444,
       "url": "https://www.swiggy.com/restaurants/hyderabad/banjara-hills/the-chocolate-room-cafe-and-lounge-977395/dineout",
-      "reason": "no-strict-coordinate-name-match"
+      "reason": "missing-coordinates"
     },
     {
       "id": "844508",
@@ -2152,10 +2150,8 @@
       "id": "731175",
       "name": "Chickpet Donne Biryani House",
       "locality": "Lingampally",
-      "lat": 17.475705,
-      "lng": 78.308438,
       "url": "https://www.swiggy.com/restaurants/hyderabad/lingampally/chickpet-donne-biryani-house-731175/dineout",
-      "reason": "no-strict-coordinate-name-match"
+      "reason": "missing-coordinates"
     },
     {
       "id": "393932",
@@ -2197,8 +2193,10 @@
       "id": "220932",
       "name": "La Pino'z Pizza",
       "locality": "Film Nagar",
+      "lat": 17.4133074794949,
+      "lng": 78.4039643565329,
       "url": "https://www.swiggy.com/restaurants/hyderabad/film-nagar/la-pinoz-pizza-220932/dineout",
-      "reason": "missing-coordinates"
+      "reason": "no-strict-coordinate-name-match"
     },
     {
       "id": "854750",
