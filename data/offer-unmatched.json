@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T06:11:41.944Z",
+  "updatedAt": "2026-12-11T23:54:50.297Z",
   "district": [
     {
       "id": "ChIJ68V1WOeZyzsRGbwjHr7a30k",
@@ -358,13 +358,13 @@
   ],
   "swiggy": [
     {
-      "id": "345356",
-      "name": "45th Avenue",
+      "id": "1488098",
+      "name": "Koki Coffee & Co. - Reserve",
       "locality": "Jubilee Hills",
-      "lat": 17.4226497855783,
-      "lng": 78.4107289214858,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/jubilee-hills/45th-avenue-345356/dineout",
-      "reason": "ambiguous-branch"
+      "lat": 17.4152682,
+      "lng": 78.40852950000001,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/jubilee-hills/koki-coffee-and-co-reserve-1488098/dineout",
+      "reason": "no-strict-coordinate-name-match"
     },
     {
       "id": "1035717",
@@ -376,13 +376,13 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "1488098",
-      "name": "Koki Coffee & Co. - Reserve",
+      "id": "345356",
+      "name": "45th Avenue",
       "locality": "Jubilee Hills",
-      "lat": 17.4152682,
-      "lng": 78.40852950000001,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/jubilee-hills/koki-coffee-and-co-reserve-1488098/dineout",
-      "reason": "no-strict-coordinate-name-match"
+      "lat": 17.4226497855783,
+      "lng": 78.4107289214858,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/jubilee-hills/45th-avenue-345356/dineout",
+      "reason": "ambiguous-branch"
     },
     {
       "id": "1168132",
@@ -511,21 +511,21 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "1269144",
-      "name": "Si Nonna's - The Original Sourdough Pizza",
-      "locality": "Gachibowli",
-      "lat": 17.4202542,
-      "lng": 78.3796752,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/gachibowli/si-nonnas-the-original-sourdough-pizza-1269144/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
       "id": "1052553",
       "name": "Mana Ruchulu Family Restaurant",
       "locality": "Gachibowli",
       "lat": 17.42638766,
       "lng": 78.37678813,
       "url": "https://www.swiggy.com/restaurants/hyderabad/gachibowli/mana-ruchulu-family-restaurant-1052553/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
+      "id": "1269144",
+      "name": "Si Nonna's - The Original Sourdough Pizza",
+      "locality": "Gachibowli",
+      "lat": 17.4202542,
+      "lng": 78.3796752,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/gachibowli/si-nonnas-the-original-sourdough-pizza-1269144/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -550,8 +550,10 @@
       "id": "835738",
       "name": "Ouvra Telugu Kitchen",
       "locality": "Madhapur",
+      "lat": 17.434488,
+      "lng": 78.388079,
       "url": "https://www.swiggy.com/restaurants/hyderabad/madhapur/ouvra-telugu-kitchen-835738/dineout",
-      "reason": "missing-coordinates"
+      "reason": "no-strict-coordinate-name-match"
     },
     {
       "id": "591458",
@@ -725,6 +727,15 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
+      "id": "1315558",
+      "name": "Mandi Bistro",
+      "locality": "Kompally",
+      "lat": 17.519524,
+      "lng": 78.482537,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/kompally/mandi-bistro-1315558/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
       "id": "728472",
       "name": "Barkaas Arabic Restaurant",
       "locality": "Kompally",
@@ -809,10 +820,8 @@
       "id": "543441",
       "name": "3 Good Guys",
       "locality": "Manikonda",
-      "lat": 17.406999,
-      "lng": 78.382775,
       "url": "https://www.swiggy.com/restaurants/hyderabad/manikonda/3-good-guys-543441/dineout",
-      "reason": "no-strict-coordinate-name-match"
+      "reason": "missing-coordinates"
     },
     {
       "id": "1309149",
@@ -851,12 +860,12 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "704825",
-      "name": "Barbeque Nation",
+      "id": "1047676",
+      "name": "Lucky Multicuisine Restaurant",
       "locality": "Miyapur",
-      "lat": 17.49595604,
-      "lng": 78.33595701,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/miyapur/barbeque-nation-704825/dineout",
+      "lat": 17.49990941,
+      "lng": 78.36167414,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/miyapur/lucky-multicuisine-restaurant-1047676/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -1085,15 +1094,6 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "741970",
-      "name": "Zafran Mandi Family Restaurant",
-      "locality": "Uppal",
-      "lat": 17.4058332,
-      "lng": 78.591244699999,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/uppal/zafran-mandi-family-restaurant-741970/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
       "id": "959513",
       "name": "Fat Tiger",
       "locality": "Uppal",
@@ -1148,21 +1148,21 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "24623",
-      "name": "Domino's Pizza",
-      "locality": "Mehdipatnam",
-      "lat": 17.400968,
-      "lng": 78.442362,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/mehdipatnam/dominos-pizza-24623/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
       "id": "1332589",
       "name": "Kunafa Story",
       "locality": "Mehdipatnam",
       "lat": 17.39628818452393,
       "lng": 78.42462906197126,
       "url": "https://www.swiggy.com/restaurants/hyderabad/mehdipatnam/kunafa-story-1332589/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
+      "id": "24623",
+      "name": "Domino's Pizza",
+      "locality": "Mehdipatnam",
+      "lat": 17.400968,
+      "lng": 78.442362,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/mehdipatnam/dominos-pizza-24623/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -1211,6 +1211,15 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
+      "id": "718339",
+      "name": "Full Moon Multicuisine Restaurant",
+      "locality": "Alwal",
+      "lat": 17.506136,
+      "lng": 78.491112,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/alwal/full-moon-multicuisine-restaurant-718339/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
       "id": "638074",
       "name": "My Fair Multicuisine Restaurant",
       "locality": "Alwal",
@@ -1226,15 +1235,6 @@
       "lat": 17.508748,
       "lng": 78.504461,
       "url": "https://www.swiggy.com/restaurants/hyderabad/alwal/wow-momo-1097974/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
-      "id": "718339",
-      "name": "Full Moon Multicuisine Restaurant",
-      "locality": "Alwal",
-      "lat": 17.506136,
-      "lng": 78.491112,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/alwal/full-moon-multicuisine-restaurant-718339/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -1256,21 +1256,21 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "503083",
-      "name": "Samosa Singh",
-      "locality": "Alwal",
-      "lat": 17.505209,
-      "lng": 78.507821,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/alwal/samosa-singh-503083/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
       "id": "1487311",
       "name": "Shawarma Carvings",
       "locality": "Alwal",
       "lat": 17.507127,
       "lng": 78.5038525,
       "url": "https://www.swiggy.com/restaurants/hyderabad/alwal/shawarma-carvings-1487311/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
+      "id": "503083",
+      "name": "Samosa Singh",
+      "locality": "Alwal",
+      "lat": 17.505209,
+      "lng": 78.507821,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/alwal/samosa-singh-503083/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -1283,12 +1283,12 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "652854",
-      "name": "Domino's Pizza",
+      "id": "668855",
+      "name": "Ohri's Cake Nation",
       "locality": "Alwal",
-      "lat": 17.5064452,
-      "lng": 78.4959076,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/alwal/dominos-pizza-652854/dineout",
+      "lat": 17.499916,
+      "lng": 78.5116,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/alwal/ohris-cake-nation-668855/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -1319,21 +1319,21 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "215305",
-      "name": "Hotel M Grand",
-      "locality": "Vanasthalipuram",
-      "lat": 17.337401594449,
-      "lng": 78.5724317087566,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/vanasthalipuram/hotel-m-grand-215305/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
       "id": "1148599",
       "name": "Lunar Loft Cafe and Kitchen",
       "locality": "Vanasthalipuram",
       "lat": 17.32075,
       "lng": 78.5601111,
       "url": "https://www.swiggy.com/restaurants/hyderabad/vanasthalipuram/lunar-loft-cafe-and-kitchen-1148599/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
+      "id": "215305",
+      "name": "Hotel M Grand",
+      "locality": "Vanasthalipuram",
+      "lat": 17.337401594449,
+      "lng": 78.5724317087566,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/vanasthalipuram/hotel-m-grand-215305/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -1370,15 +1370,6 @@
       "lat": 17.3356668,
       "lng": 78.5662813,
       "url": "https://www.swiggy.com/restaurants/hyderabad/vanasthalipuram/haya-eatery-1157863/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
-      "id": "854181",
-      "name": "MJM Art Coffee And Kitchen",
-      "locality": "Vanasthalipuram",
-      "lat": 17.336206,
-      "lng": 78.571273,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/vanasthalipuram/mjm-art-coffee-and-kitchen-854181/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -1640,6 +1631,15 @@
       "lat": 17.4669205,
       "lng": 78.3105204,
       "url": "https://www.swiggy.com/restaurants/hyderabad/nallagandla/barbeque-nation-1134923/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
+      "id": "704825",
+      "name": "Barbeque Nation",
+      "locality": "Miyapur",
+      "lat": 17.49595604,
+      "lng": 78.33595701,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/miyapur/barbeque-nation-704825/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -1958,21 +1958,21 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "393932",
-      "name": "Chickpet Donne Biryani House",
-      "locality": "Trimulgherry",
-      "lat": 17.46942,
-      "lng": 78.50859,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/trimulgherry/chickpet-donne-biryani-house-393932/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
       "id": "731175",
       "name": "Chickpet Donne Biryani House",
       "locality": "Lingampally",
       "lat": 17.475705,
       "lng": 78.308438,
       "url": "https://www.swiggy.com/restaurants/hyderabad/lingampally/chickpet-donne-biryani-house-731175/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
+      "id": "393932",
+      "name": "Chickpet Donne Biryani House",
+      "locality": "Trimulgherry",
+      "lat": 17.46942,
+      "lng": 78.50859,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/trimulgherry/chickpet-donne-biryani-house-393932/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -2138,21 +2138,21 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "1384114",
-      "name": "Domino's Pizza",
-      "locality": "Manikonda",
-      "lat": 17.400217,
-      "lng": 78.391157,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/manikonda/dominos-pizza-1384114/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
       "id": "24611",
       "name": "Domino's Pizza",
       "locality": "RR District",
       "lat": 17.45053,
       "lng": 78.382247,
       "url": "https://www.swiggy.com/restaurants/hyderabad/rr-district/dominos-pizza-24611/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
+      "id": "1384114",
+      "name": "Domino's Pizza",
+      "locality": "Manikonda",
+      "lat": 17.400217,
+      "lng": 78.391157,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/manikonda/dominos-pizza-1384114/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
