@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T12:18:32.151Z",
+  "updatedAt": "2026-12-16T06:13:38.639Z",
   "district": [
     {
       "id": "ChIJ68V1WOeZyzsRGbwjHr7a30k",
@@ -406,8 +406,10 @@
       "id": "656966",
       "name": "Harley's Fine Baking",
       "locality": "Nanakramguda",
+      "lat": 17.420072,
+      "lng": 78.354198,
       "url": "https://www.swiggy.com/restaurants/hyderabad/nanakramguda/harleys-fine-baking-656966/dineout",
-      "reason": "missing-coordinates"
+      "reason": "no-strict-coordinate-name-match"
     },
     {
       "id": "1172717",
@@ -1112,33 +1114,6 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "110791",
-      "name": "By The Bay - Bar Exchange",
-      "locality": "Masab tank",
-      "lat": 17.421804,
-      "lng": 78.465312,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/masab-tank/by-the-bay-bar-exchange-110791/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
-      "id": "1188772",
-      "name": "Grill'd Chook",
-      "locality": "Masab Tank",
-      "lat": 17.4015951,
-      "lng": 78.4536265,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/masab-tank/grilld-chook-1188772/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
-      "id": "812830",
-      "name": "Shanghai Chef",
-      "locality": "Masab Tank",
-      "lat": 17.404584,
-      "lng": 78.454946,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/masab-tank/shanghai-chef-812830/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
       "id": "24623",
       "name": "Domino's Pizza",
       "locality": "Mehdipatnam",
@@ -1199,105 +1174,6 @@
       "lat": 17.3916026761863,
       "lng": 78.4473909884024,
       "url": "https://www.swiggy.com/restaurants/hyderabad/mehdipatnam/al-kareem-hotel-491266/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
-      "id": "1405331",
-      "name": "Big Burger Co",
-      "locality": "Alwal",
-      "lat": 17.5133875,
-      "lng": 78.49307809999999,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/alwal/big-burger-co-1405331/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
-      "id": "728458",
-      "name": "Sandwich Eatery",
-      "locality": "Alwal",
-      "lat": 17.5025397,
-      "lng": 78.4705482,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/alwal/sandwich-eatery-728458/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
-      "id": "718339",
-      "name": "Full Moon Multicuisine Restaurant",
-      "locality": "Alwal",
-      "lat": 17.506136,
-      "lng": 78.491112,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/alwal/full-moon-multicuisine-restaurant-718339/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
-      "id": "1405145",
-      "name": "The Fusion Pizza",
-      "locality": "Alwal",
-      "lat": 17.5133875,
-      "lng": 78.49307809999999,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/alwal/the-fusion-pizza-1405145/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
-      "id": "638074",
-      "name": "My Fair Multicuisine Restaurant",
-      "locality": "Alwal",
-      "lat": 17.492628,
-      "lng": 78.512653,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/alwal/my-fair-multicuisine-restaurant-638074/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
-      "id": "1097974",
-      "name": "Wow! Momo",
-      "locality": "Alwal",
-      "lat": 17.508748,
-      "lng": 78.504461,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/alwal/wow-momo-1097974/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
-      "id": "1164953",
-      "name": "Wow! Momo",
-      "locality": "Alwal",
-      "lat": 17.483,
-      "lng": 78.4996,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/alwal/wow-momo-1164953/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
-      "id": "1487311",
-      "name": "Shawarma Carvings",
-      "locality": "Alwal",
-      "lat": 17.507127,
-      "lng": 78.5038525,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/alwal/shawarma-carvings-1487311/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
-      "id": "708661",
-      "name": "Pizza Hut",
-      "locality": "Alwal",
-      "lat": 17.506382,
-      "lng": 78.496591,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/alwal/pizza-hut-708661/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
-      "id": "503083",
-      "name": "Samosa Singh",
-      "locality": "Alwal",
-      "lat": 17.505209,
-      "lng": 78.507821,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/alwal/samosa-singh-503083/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
-      "id": "668855",
-      "name": "Ohri's Cake Nation",
-      "locality": "Alwal",
-      "lat": 17.499916,
-      "lng": 78.5116,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/alwal/ohris-cake-nation-668855/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -2177,10 +2053,8 @@
       "id": "24610",
       "name": "Domino's Pizza",
       "locality": "Gachibowli",
-      "lat": 17.4417803854788,
-      "lng": 78.3577807876968,
       "url": "https://www.swiggy.com/restaurants/hyderabad/gachibowli/dominos-pizza-24610/dineout",
-      "reason": "no-strict-coordinate-name-match"
+      "reason": "missing-coordinates"
     },
     {
       "id": "24615",
