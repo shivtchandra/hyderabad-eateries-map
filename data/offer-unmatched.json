@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:28:35.865Z",
+  "updatedAt": "2026-12-17T06:19:13.390Z",
   "district": [
     {
       "id": "ChIJ68V1WOeZyzsRGbwjHr7a30k",
@@ -1225,8 +1225,10 @@
       "id": "728458",
       "name": "Sandwich Eatery",
       "locality": "Alwal",
+      "lat": 17.5025397,
+      "lng": 78.4705482,
       "url": "https://www.swiggy.com/restaurants/hyderabad/alwal/sandwich-eatery-728458/dineout",
-      "reason": "missing-coordinates"
+      "reason": "no-strict-coordinate-name-match"
     },
     {
       "id": "718339",
@@ -2059,10 +2061,10 @@
     {
       "id": "903189",
       "name": "La Pino'z Pizza",
-      "locality": "Ameerpet",
+      "locality": "Begumpet",
       "lat": 17.4359267290958,
       "lng": 78.4566261375541,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/ameerpet/la-pinoz-pizza-903189/dineout",
+      "url": "https://www.swiggy.com/restaurants/hyderabad/begumpet/la-pinoz-pizza-903189/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
