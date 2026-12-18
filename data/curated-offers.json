@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T10:00:24.617Z",
+  "updatedAt": "2026-12-18T18:00:50.223Z",
   "totalSpotsWithOffers": 594,
   "spots": {
     "ChIJKyxGIoiXyzsRPY8PASGdTW0": {
@@ -2243,12 +2243,12 @@
           "method": "coordinates-name",
           "distanceM": 236,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:49:37.902Z"
+          "matchedAt": "2026-12-18T17:49:38.176Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:49:37.902Z",
+        "fetchedAt": "2026-12-18T17:49:38.176Z",
         "deal": {
-          "title": "Flat 10% off + Rush-hour access",
+          "title": "Flat 10% off on Total Bill",
           "on": "on pre-booking",
           "pct": 10,
           "flat": null,
@@ -2265,7 +2265,20 @@
         },
         "schedule": [
           {
-            "title": "Flat 10% off + Rush-hour access",
+            "title": "Flat 10% off on Total Bill",
+            "mode": "prebook",
+            "days": [
+              0,
+              5,
+              6
+            ],
+            "fee": 500,
+            "pct": 10,
+            "flat": null,
+            "note": "Available on Fri-Sun with booking fee: ₹500"
+          },
+          {
+            "title": "Flat 10% off on Total Bill",
             "mode": "prebook",
             "days": [
               1,
@@ -2277,19 +2290,6 @@
             "pct": 10,
             "flat": null,
             "note": "Available on Mon-Thu with booking fee: ₹150"
-          },
-          {
-            "title": "Flat 10% off + Rush-hour access",
-            "mode": "prebook",
-            "days": [
-              0,
-              5,
-              6
-            ],
-            "fee": 500,
-            "pct": 10,
-            "flat": null,
-            "note": "Available on Fri-Sun with booking fee: ₹500"
           }
         ],
         "cardOffers": [],
@@ -2297,7 +2297,7 @@
         "offers": [
           {
             "type": "FLAT",
-            "title": "Flat 10% off + Rush-hour access",
+            "title": "Flat 10% off on Total Bill",
             "desc": "on pre-booking"
           },
           {
@@ -3395,10 +3395,10 @@
           "method": "coordinates-name",
           "distanceM": 6,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:51:50.824Z"
+          "matchedAt": "2026-12-18T17:51:49.651Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:51:50.824Z",
+        "fetchedAt": "2026-12-18T17:51:49.651Z",
         "deal": {
           "title": "Reserve Now",
           "on": "on pre-booking",
@@ -4123,10 +4123,10 @@
           "method": "coordinates-name",
           "distanceM": 18,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:49:31.357Z"
+          "matchedAt": "2026-12-18T17:49:31.759Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:49:31.357Z",
+        "fetchedAt": "2026-12-18T17:49:31.759Z",
         "deal": {
           "title": "Flat 15% off on Total Bill",
           "on": "on pre-booking",
@@ -4399,10 +4399,10 @@
           "method": "coordinates-name",
           "distanceM": 270,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:56:10.692Z"
+          "matchedAt": "2026-12-18T17:56:21.078Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:56:10.692Z",
+        "fetchedAt": "2026-12-18T17:56:21.078Z",
         "deal": null,
         "schedule": [],
         "cardOffers": [
@@ -5145,10 +5145,10 @@
           "method": "coordinates-name",
           "distanceM": 175,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:49:33.822Z"
+          "matchedAt": "2026-12-18T17:49:34.470Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:49:33.822Z",
+        "fetchedAt": "2026-12-18T17:49:34.470Z",
         "deal": {
           "title": "Flat 40% off on Weekends",
           "on": "on pre-booking",
@@ -5478,10 +5478,10 @@
           "method": "coordinates-name",
           "distanceM": 12,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:56:43.207Z"
+          "matchedAt": "2026-12-18T17:56:52.220Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:56:43.207Z",
+        "fetchedAt": "2026-12-18T17:56:52.220Z",
         "deal": null,
         "schedule": [
           {
@@ -5788,10 +5788,10 @@
           "method": "coordinates-name",
           "distanceM": 15,
           "nameScore": 0.5,
-          "matchedAt": "2026-12-18T09:50:25.375Z"
+          "matchedAt": "2026-12-18T17:50:24.970Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:50:25.375Z",
+        "fetchedAt": "2026-12-18T17:50:24.970Z",
         "deal": {
           "title": "Flat 30% off on Total Bill",
           "on": "on pre-booking",
@@ -6051,10 +6051,10 @@
           "method": "coordinates-name",
           "distanceM": 19,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:50:33.911Z"
+          "matchedAt": "2026-12-18T17:50:33.199Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:50:33.911Z",
+        "fetchedAt": "2026-12-18T17:50:33.199Z",
         "deal": {
           "title": "Flat 25% off on Total Bill",
           "on": "on pre-booking",
@@ -6838,10 +6838,10 @@
           "method": "coordinates-name",
           "distanceM": 48,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:50:09.067Z"
+          "matchedAt": "2026-12-18T17:50:08.060Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:50:09.067Z",
+        "fetchedAt": "2026-12-18T17:50:08.060Z",
         "deal": {
           "title": "Flat 15% off on Total Bill",
           "on": "on pre-booking",
@@ -7160,25 +7160,21 @@
           "method": "coordinates-name",
           "distanceM": 3,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:50:16.656Z"
+          "matchedAt": "2026-12-18T17:50:16.384Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:50:16.656Z",
+        "fetchedAt": "2026-12-18T17:50:16.384Z",
         "deal": {
-          "title": "Flat 45% Off on Total Bill",
+          "title": "Flat 25% Off on Weekends",
           "on": "on pre-booking",
-          "pct": 45,
+          "pct": 25,
           "flat": null,
           "applicableNow": null,
           "allDay": true,
-          "note": "Available on Mon-Sun with booking fee: ₹25",
+          "note": "Available on Fri-Sun with booking fee: ₹25",
           "bookingMode": "prebook",
           "days": [
             0,
-            1,
-            2,
-            3,
-            4,
             5,
             6
           ],
@@ -7198,23 +7194,6 @@
             "pct": 45,
             "flat": null,
             "note": "Available on Mon-Thu with booking fee: ₹25"
-          },
-          {
-            "title": "Flat 45% Off on Total Bill",
-            "mode": "prebook",
-            "days": [
-              0,
-              1,
-              2,
-              3,
-              4,
-              5,
-              6
-            ],
-            "fee": 25,
-            "pct": 45,
-            "flat": null,
-            "note": "Available on Mon-Sun with booking fee: ₹25"
           },
           {
             "title": "Flat 40% Off on Total Bill",
@@ -7399,7 +7378,7 @@
         "offers": [
           {
             "type": "FLAT",
-            "title": "Flat 45% Off on Total Bill",
+            "title": "Flat 25% Off on Weekends",
             "desc": "on pre-booking"
           },
           {
@@ -8878,10 +8857,10 @@
           "method": "coordinates-name",
           "distanceM": 4,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:53:34.665Z"
+          "matchedAt": "2026-12-18T17:53:35.432Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:53:34.665Z",
+        "fetchedAt": "2026-12-18T17:53:35.432Z",
         "deal": {
           "title": "Flat 10% off on total bill",
           "on": "on pre-booking",
@@ -9614,10 +9593,10 @@
           "method": "coordinates-name",
           "distanceM": 17,
           "nameScore": 0.667,
-          "matchedAt": "2026-12-18T09:53:46.165Z"
+          "matchedAt": "2026-12-18T17:53:49.311Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:53:46.165Z",
+        "fetchedAt": "2026-12-18T17:53:49.311Z",
         "deal": {
           "title": "Flat 30% off on Total Bill",
           "on": "on pre-booking",
@@ -10474,10 +10453,10 @@
           "method": "coordinates-name",
           "distanceM": 10,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:50:12.625Z"
+          "matchedAt": "2026-12-18T17:50:12.136Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:50:12.625Z",
+        "fetchedAt": "2026-12-18T17:50:12.136Z",
         "deal": {
           "title": "Flat 15% off on total bill",
           "on": "on pre-booking",
@@ -10500,6 +10479,19 @@
         },
         "schedule": [
           {
+            "title": "Flat 10% off on Total Bill",
+            "mode": "prebook",
+            "days": [
+              0,
+              5,
+              6
+            ],
+            "fee": 25,
+            "pct": 10,
+            "flat": null,
+            "note": "Available on Fri-Sun with booking fee: ₹25"
+          },
+          {
             "title": "Flat 10% off on Weekdays",
             "mode": "prebook",
             "days": [
@@ -10512,19 +10504,6 @@
             "pct": 10,
             "flat": null,
             "note": "Available on Mon-Thu with booking fee: ₹25"
-          },
-          {
-            "title": "Flat 10% off on Total Bill",
-            "mode": "prebook",
-            "days": [
-              0,
-              5,
-              6
-            ],
-            "fee": 25,
-            "pct": 10,
-            "flat": null,
-            "note": "Available on Fri-Sun with booking fee: ₹25"
           },
           {
             "title": "Flat 15% off on total bill",
@@ -11263,10 +11242,10 @@
           "method": "coordinates-name",
           "distanceM": 3,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:49:49.937Z"
+          "matchedAt": "2026-12-18T17:49:50.109Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:49:49.937Z",
+        "fetchedAt": "2026-12-18T17:49:50.109Z",
         "deal": {
           "title": "Flat 10% Off on Total Bill",
           "on": "on pre-booking",
@@ -11517,10 +11496,10 @@
           "method": "coordinates-name",
           "distanceM": 0,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:51:44.320Z"
+          "matchedAt": "2026-12-18T17:51:43.282Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:51:44.320Z",
+        "fetchedAt": "2026-12-18T17:51:43.282Z",
         "deal": {
           "title": "Flat 55% Off on Total Bill",
           "on": "on pre-booking",
@@ -11898,10 +11877,10 @@
           "method": "coordinates-name",
           "distanceM": 22,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:57:11.391Z"
+          "matchedAt": "2026-12-18T17:57:19.170Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:57:11.391Z",
+        "fetchedAt": "2026-12-18T17:57:19.171Z",
         "deal": {
           "title": "Flat 10% Off on Total Bill",
           "on": "on pre-booking",
@@ -13758,10 +13737,10 @@
           "method": "coordinates-name",
           "distanceM": 15,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:53:21.625Z"
+          "matchedAt": "2026-12-18T17:53:21.271Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:53:21.625Z",
+        "fetchedAt": "2026-12-18T17:53:21.271Z",
         "deal": {
           "title": "Flat 20% off on Total Bill",
           "on": "on pre-booking",
@@ -14049,10 +14028,10 @@
           "method": "coordinates-name",
           "distanceM": 27,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:56:15.877Z"
+          "matchedAt": "2026-12-18T17:56:26.856Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:56:15.877Z",
+        "fetchedAt": "2026-12-18T17:56:26.856Z",
         "deal": {
           "title": "Flat 25% off on total bill",
           "on": "on walk-in",
@@ -14538,10 +14517,10 @@
           "method": "coordinates-name",
           "distanceM": 0,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:53:15.010Z"
+          "matchedAt": "2026-12-18T17:53:14.646Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:53:15.010Z",
+        "fetchedAt": "2026-12-18T17:53:14.646Z",
         "deal": {
           "title": "Flat 25% off on Total Bill",
           "on": "on pre-booking",
@@ -15094,10 +15073,10 @@
           "method": "coordinates-name",
           "distanceM": 272,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:52:12.447Z"
+          "matchedAt": "2026-12-18T17:52:11.138Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:52:12.447Z",
+        "fetchedAt": "2026-12-18T17:52:11.138Z",
         "deal": {
           "title": "Flat 40% Off on Total Bill",
           "on": "on pre-booking",
@@ -16786,10 +16765,10 @@
           "method": "coordinates-name",
           "distanceM": 3,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:59:54.536Z"
+          "matchedAt": "2026-12-18T18:00:20.034Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:59:54.536Z",
+        "fetchedAt": "2026-12-18T18:00:20.034Z",
         "deal": {
           "title": "Reserve Now",
           "on": "on pre-booking",
@@ -17177,10 +17156,10 @@
           "method": "coordinates-name",
           "distanceM": 10,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:55:21.794Z"
+          "matchedAt": "2026-12-18T17:55:30.795Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:55:21.794Z",
+        "fetchedAt": "2026-12-18T17:55:30.795Z",
         "deal": {
           "title": "Flat 10% off on Total Bill",
           "on": "on pre-booking",
@@ -17471,10 +17450,10 @@
           "method": "coordinates-name",
           "distanceM": 69,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:49:35.581Z"
+          "matchedAt": "2026-12-18T17:49:36.601Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:49:35.581Z",
+        "fetchedAt": "2026-12-18T17:49:36.601Z",
         "deal": {
           "title": "Flat 20% off on Total Bill",
           "on": "on pre-booking",
@@ -18004,10 +17983,10 @@
           "method": "coordinates-name",
           "distanceM": 0,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:51:38.751Z"
+          "matchedAt": "2026-12-18T17:51:37.614Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:51:38.751Z",
+        "fetchedAt": "2026-12-18T17:51:37.614Z",
         "deal": {
           "title": "Flat 25% off on Total Bill",
           "on": "on pre-booking",
@@ -19844,10 +19823,10 @@
           "method": "coordinates-name",
           "distanceM": 1,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:59:42.612Z"
+          "matchedAt": "2026-12-18T18:00:08.588Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:59:42.612Z",
+        "fetchedAt": "2026-12-18T18:00:08.588Z",
         "deal": {
           "title": "Flat 15% Off On Total Bill",
           "on": "on pre-booking",
@@ -20525,10 +20504,10 @@
           "method": "coordinates-name",
           "distanceM": 0,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:49:52.112Z"
+          "matchedAt": "2026-12-18T17:49:51.699Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:49:52.112Z",
+        "fetchedAt": "2026-12-18T17:49:51.699Z",
         "deal": {
           "title": "Flat 10% off on Total Bill",
           "on": "on pre-booking",
@@ -21013,10 +20992,10 @@
           "method": "coordinates-name",
           "distanceM": 5,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:56:49.391Z"
+          "matchedAt": "2026-12-18T17:56:57.462Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:56:49.391Z",
+        "fetchedAt": "2026-12-18T17:56:57.462Z",
         "deal": {
           "title": "Flat 10% Off on Total Bill",
           "on": "on pre-booking",
@@ -21579,10 +21558,10 @@
           "method": "coordinates-name",
           "distanceM": 8,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:50:41.705Z"
+          "matchedAt": "2026-12-18T17:50:39.868Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:50:41.705Z",
+        "fetchedAt": "2026-12-18T17:50:39.868Z",
         "deal": {
           "title": "Flat 10% off on total bill",
           "on": "on pre-booking",
@@ -22948,10 +22927,10 @@
           "method": "coordinates-name",
           "distanceM": 3,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:57:27.174Z"
+          "matchedAt": "2026-12-18T17:57:34.247Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:57:27.174Z",
+        "fetchedAt": "2026-12-18T17:57:34.247Z",
         "deal": {
           "title": "Flat 35% off on Total Bill",
           "on": "on pre-booking",
@@ -23253,10 +23232,10 @@
           "method": "coordinates-name",
           "distanceM": 33,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:49:17.829Z"
+          "matchedAt": "2026-12-18T17:49:18.091Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:49:17.829Z",
+        "fetchedAt": "2026-12-18T17:49:18.091Z",
         "deal": {
           "title": "Flat 15% off on Total Bill",
           "on": "on pre-booking",
@@ -24523,10 +24502,10 @@
           "method": "coordinates-name",
           "distanceM": 1,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T10:00:03.187Z"
+          "matchedAt": "2026-12-18T18:00:26.913Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T10:00:03.187Z",
+        "fetchedAt": "2026-12-18T18:00:26.913Z",
         "deal": {
           "title": "Flat 10% off on Total Bill",
           "on": "on pre-booking",
@@ -25401,12 +25380,12 @@
           "method": "coordinates-name",
           "distanceM": 0,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:55:46.423Z"
+          "matchedAt": "2026-12-18T17:55:55.895Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:55:46.423Z",
+        "fetchedAt": "2026-12-18T17:55:55.895Z",
         "deal": {
-          "title": "Flat 30% off",
+          "title": "Flat 30% off on Total Bill",
           "on": "on pre-booking",
           "pct": 30,
           "flat": null,
@@ -25427,7 +25406,7 @@
         },
         "schedule": [
           {
-            "title": "Flat 30% off",
+            "title": "Flat 30% off on Total Bill",
             "mode": "prebook",
             "days": [
               0,
@@ -25626,7 +25605,7 @@
         "offers": [
           {
             "type": "FLAT",
-            "title": "Flat 30% off",
+            "title": "Flat 30% off on Total Bill",
             "desc": "on pre-booking"
           },
           {
@@ -26237,10 +26216,10 @@
           "method": "coordinates-name",
           "distanceM": 439,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:54:59.900Z"
+          "matchedAt": "2026-12-18T17:55:11.051Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:54:59.900Z",
+        "fetchedAt": "2026-12-18T17:55:11.051Z",
         "deal": {
           "title": "Flat 10% off on total bill",
           "on": "on pre-booking",
@@ -27209,10 +27188,10 @@
           "method": "coordinates-name",
           "distanceM": 22,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:55:34.677Z"
+          "matchedAt": "2026-12-18T17:55:44.665Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:55:34.677Z",
+        "fetchedAt": "2026-12-18T17:55:44.665Z",
         "deal": {
           "title": "Flat 10% Off on Total Bill",
           "on": "on pre-booking",
@@ -28862,10 +28841,10 @@
           "method": "coordinates-name",
           "distanceM": 0,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:50:52.316Z"
+          "matchedAt": "2026-12-18T17:50:51.547Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:50:52.316Z",
+        "fetchedAt": "2026-12-18T17:50:51.547Z",
         "deal": {
           "title": "Flat 10% Off on Total Bill",
           "on": "on pre-booking",
@@ -29082,10 +29061,10 @@
           "method": "coordinates-name",
           "distanceM": 0,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:50:54.043Z"
+          "matchedAt": "2026-12-18T17:50:53.511Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:50:54.043Z",
+        "fetchedAt": "2026-12-18T17:50:53.511Z",
         "deal": null,
         "schedule": [],
         "cardOffers": [
@@ -29935,10 +29914,10 @@
           "method": "coordinates-name",
           "distanceM": 85,
           "nameScore": 0.5,
-          "matchedAt": "2026-12-18T09:51:19.908Z"
+          "matchedAt": "2026-12-18T17:51:18.870Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:51:19.908Z",
+        "fetchedAt": "2026-12-18T17:51:18.870Z",
         "deal": {
           "title": "Flat 15% off on Total Bill",
           "on": "on pre-booking",
@@ -30639,10 +30618,10 @@
           "method": "coordinates-name",
           "distanceM": 26,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:57:56.892Z"
+          "matchedAt": "2026-12-18T17:58:08.483Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:57:56.892Z",
+        "fetchedAt": "2026-12-18T17:58:08.483Z",
         "deal": {
           "title": "Flat 30% off on Total Bill",
           "on": "on pre-booking",
@@ -31007,10 +30986,10 @@
           "method": "coordinates-name",
           "distanceM": 0,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:52:35.093Z"
+          "matchedAt": "2026-12-18T17:52:33.407Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:52:35.093Z",
+        "fetchedAt": "2026-12-18T17:52:33.408Z",
         "deal": {
           "title": "Flat 10% Off on Total Bill",
           "on": "on pre-booking",
@@ -31274,10 +31253,10 @@
           "method": "coordinates-name",
           "distanceM": 81,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:52:24.572Z"
+          "matchedAt": "2026-12-18T17:52:24.814Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:52:24.572Z",
+        "fetchedAt": "2026-12-18T17:52:24.814Z",
         "deal": {
           "title": "Flat 20% off on Total Bill",
           "on": "on pre-booking",
@@ -31540,10 +31519,10 @@
           "method": "coordinates-name",
           "distanceM": 27,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:52:30.887Z"
+          "matchedAt": "2026-12-18T17:52:30.624Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:52:30.887Z",
+        "fetchedAt": "2026-12-18T17:52:30.624Z",
         "deal": {
           "title": "Flat 10% off on total bill",
           "on": "on pre-booking",
@@ -31838,10 +31817,10 @@
           "method": "coordinates-name",
           "distanceM": 0,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:52:39.284Z"
+          "matchedAt": "2026-12-18T17:52:37.143Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:52:39.284Z",
+        "fetchedAt": "2026-12-18T17:52:37.143Z",
         "deal": {
           "title": "Flat 30% off on Total Bill",
           "on": "on pre-booking",
@@ -32421,10 +32400,10 @@
           "method": "coordinates-name",
           "distanceM": 5,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:54:40.968Z"
+          "matchedAt": "2026-12-18T17:54:44.726Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:54:40.968Z",
+        "fetchedAt": "2026-12-18T17:54:44.726Z",
         "deal": {
           "title": "Reserve Now",
           "on": "on pre-booking",
@@ -32688,10 +32667,10 @@
           "method": "coordinates-name",
           "distanceM": 1,
           "nameScore": 0.667,
-          "matchedAt": "2026-12-18T09:54:35.320Z"
+          "matchedAt": "2026-12-18T17:54:39.016Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:54:35.320Z",
+        "fetchedAt": "2026-12-18T17:54:39.016Z",
         "deal": {
           "title": "Flat 15% Off on Total Bill",
           "on": "on pre-booking",
@@ -32988,10 +32967,10 @@
           "method": "coordinates-name",
           "distanceM": 19,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:59:21.796Z"
+          "matchedAt": "2026-12-18T17:59:44.869Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:59:21.796Z",
+        "fetchedAt": "2026-12-18T17:59:44.869Z",
         "deal": {
           "title": "Reserve Now",
           "on": "on pre-booking",
@@ -33572,10 +33551,10 @@
           "method": "coordinates-name",
           "distanceM": 6,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:49:48.350Z"
+          "matchedAt": "2026-12-18T17:49:47.818Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:49:48.350Z",
+        "fetchedAt": "2026-12-18T17:49:47.818Z",
         "deal": {
           "title": "Reserve Now",
           "on": "on pre-booking",
@@ -33918,10 +33897,10 @@
           "method": "coordinates-name",
           "distanceM": 0,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:49:29.775Z"
+          "matchedAt": "2026-12-18T17:49:29.678Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:49:29.775Z",
+        "fetchedAt": "2026-12-18T17:49:29.678Z",
         "deal": {
           "title": "Flat 10% off on total bill",
           "on": "on pre-booking",
@@ -35564,10 +35543,10 @@
           "method": "coordinates-name",
           "distanceM": 87,
           "nameScore": 0.5,
-          "matchedAt": "2026-12-18T09:58:15.226Z"
+          "matchedAt": "2026-12-18T17:58:29.912Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:58:15.226Z",
+        "fetchedAt": "2026-12-18T17:58:29.912Z",
         "deal": {
           "title": "Flat 20% off on Total Bill",
           "on": "on pre-booking",
@@ -35841,10 +35820,10 @@
           "method": "coordinates-name",
           "distanceM": 39,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:56:55.236Z"
+          "matchedAt": "2026-12-18T17:57:03.466Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:56:55.236Z",
+        "fetchedAt": "2026-12-18T17:57:03.466Z",
         "deal": {
           "title": "Flat 20% off on Total Bill",
           "on": "on pre-booking",
@@ -36214,10 +36193,10 @@
           "method": "coordinates-name",
           "distanceM": 27,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:59:10.964Z"
+          "matchedAt": "2026-12-18T17:59:35.286Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:59:10.964Z",
+        "fetchedAt": "2026-12-18T17:59:35.286Z",
         "deal": null,
         "schedule": [],
         "cardOffers": [
@@ -36533,10 +36512,10 @@
           "method": "coordinates-name",
           "distanceM": 26,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:53:39.128Z"
+          "matchedAt": "2026-12-18T17:53:40.876Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:53:39.128Z",
+        "fetchedAt": "2026-12-18T17:53:40.876Z",
         "deal": {
           "title": "Flat 10% Off On Total Bill",
           "on": "on pre-booking",
@@ -36837,10 +36816,10 @@
           "method": "coordinates-name",
           "distanceM": 49,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:53:44.279Z"
+          "matchedAt": "2026-12-18T17:53:47.117Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:53:44.279Z",
+        "fetchedAt": "2026-12-18T17:53:47.117Z",
         "deal": {
           "title": "Flat 30% off on Buffet",
           "on": "on pre-booking",
@@ -37183,10 +37162,10 @@
           "method": "coordinates-name",
           "distanceM": 3,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:53:09.893Z"
+          "matchedAt": "2026-12-18T17:53:08.553Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:53:09.893Z",
+        "fetchedAt": "2026-12-18T17:53:08.553Z",
         "deal": {
           "title": "Flat 20% Off on Total Bill",
           "on": "on pre-booking",
@@ -37467,10 +37446,10 @@
           "method": "coordinates-name",
           "distanceM": 0,
           "nameScore": 0.667,
-          "matchedAt": "2026-12-18T09:53:13.616Z"
+          "matchedAt": "2026-12-18T17:53:12.617Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:53:13.616Z",
+        "fetchedAt": "2026-12-18T17:53:12.617Z",
         "deal": {
           "title": "Flat 25% Off on Total Bill",
           "on": "on pre-booking",
@@ -37773,10 +37752,10 @@
           "method": "coordinates-name",
           "distanceM": 0,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:53:04.224Z"
+          "matchedAt": "2026-12-18T17:53:03.128Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:53:04.224Z",
+        "fetchedAt": "2026-12-18T17:53:03.128Z",
         "deal": null,
         "schedule": [],
         "cardOffers": [
@@ -37926,10 +37905,10 @@
           "method": "coordinates-name",
           "distanceM": 30,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:53:17.206Z"
+          "matchedAt": "2026-12-18T17:53:17.042Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:53:17.206Z",
+        "fetchedAt": "2026-12-18T17:53:17.042Z",
         "deal": null,
         "schedule": [],
         "cardOffers": [
@@ -38664,10 +38643,10 @@
           "method": "coordinates-name",
           "distanceM": 5,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:54:57.884Z"
+          "matchedAt": "2026-12-18T17:55:08.837Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:54:57.884Z",
+        "fetchedAt": "2026-12-18T17:55:08.837Z",
         "deal": {
           "title": "Flat 10% Off on Total Bill",
           "on": "on pre-booking",
@@ -38881,10 +38860,10 @@
           "method": "coordinates-name",
           "distanceM": 102,
           "nameScore": 0.5,
-          "matchedAt": "2026-12-18T09:55:01.252Z"
+          "matchedAt": "2026-12-18T17:55:12.256Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:55:01.252Z",
+        "fetchedAt": "2026-12-18T17:55:12.256Z",
         "deal": {
           "title": "Flat 10% Off On Total Bill",
           "on": "on pre-booking",
@@ -39337,10 +39316,10 @@
           "method": "coordinates-name",
           "distanceM": 0,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:54:17.386Z"
+          "matchedAt": "2026-12-18T17:54:21.973Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:54:17.386Z",
+        "fetchedAt": "2026-12-18T17:54:21.973Z",
         "deal": {
           "title": "Flat 10% off on Total Bill",
           "on": "on pre-booking",
@@ -39554,10 +39533,10 @@
           "method": "coordinates-name",
           "distanceM": 0,
           "nameScore": 0.667,
-          "matchedAt": "2026-12-18T09:53:51.955Z"
+          "matchedAt": "2026-12-18T17:53:55.360Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:53:51.955Z",
+        "fetchedAt": "2026-12-18T17:53:55.360Z",
         "deal": {
           "title": "Flat 15% Off on Total Bill",
           "on": "on pre-booking",
@@ -39933,10 +39912,10 @@
           "method": "coordinates-name",
           "distanceM": 2,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:55:27.629Z"
+          "matchedAt": "2026-12-18T17:55:36.955Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:55:27.629Z",
+        "fetchedAt": "2026-12-18T17:55:36.955Z",
         "deal": {
           "title": "Flat 20% off on Total Bill",
           "on": "on pre-booking",
@@ -40924,10 +40903,10 @@
           "method": "coordinates-name",
           "distanceM": 7,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:57:45.164Z"
+          "matchedAt": "2026-12-18T17:57:54.703Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:57:45.164Z",
+        "fetchedAt": "2026-12-18T17:57:54.703Z",
         "deal": {
           "title": "Reserve Now",
           "on": "on pre-booking",
@@ -41589,10 +41568,10 @@
           "method": "coordinates-name",
           "distanceM": 9,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:51:23.883Z"
+          "matchedAt": "2026-12-18T17:51:22.951Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:51:23.883Z",
+        "fetchedAt": "2026-12-18T17:51:22.951Z",
         "deal": {
           "title": "Flat 20% off on Total Bill",
           "on": "on pre-booking",
@@ -41991,10 +41970,10 @@
           "method": "coordinates-name",
           "distanceM": 1,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:57:40.132Z"
+          "matchedAt": "2026-12-18T17:57:49.208Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:57:40.132Z",
+        "fetchedAt": "2026-12-18T17:57:49.208Z",
         "deal": {
           "title": "Reserve Now",
           "on": "on pre-booking",
@@ -42226,10 +42205,10 @@
           "method": "coordinates-name",
           "distanceM": 0,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:52:02.554Z"
+          "matchedAt": "2026-12-18T17:52:00.605Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:52:02.554Z",
+        "fetchedAt": "2026-12-18T17:52:00.605Z",
         "deal": null,
         "schedule": [],
         "cardOffers": [
@@ -42517,10 +42496,10 @@
           "method": "coordinates-name",
           "distanceM": 21,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:53:07.786Z"
+          "matchedAt": "2026-12-18T17:53:06.566Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:53:07.786Z",
+        "fetchedAt": "2026-12-18T17:53:06.566Z",
         "deal": {
           "title": "Flat 10% off on total bill",
           "on": "on pre-booking",
@@ -43150,10 +43129,10 @@
           "method": "coordinates-name",
           "distanceM": 1,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:52:37.363Z"
+          "matchedAt": "2026-12-18T17:52:34.968Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:52:37.363Z",
+        "fetchedAt": "2026-12-18T17:52:34.968Z",
         "deal": {
           "title": "Flat 10% Off On Total Bill",
           "on": "on pre-booking",
@@ -43387,10 +43366,10 @@
           "method": "coordinates-name",
           "distanceM": 34,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:58:10.956Z"
+          "matchedAt": "2026-12-18T17:58:24.436Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:58:10.956Z",
+        "fetchedAt": "2026-12-18T17:58:24.436Z",
         "deal": {
           "title": "Reserve Now",
           "on": "on pre-booking",
@@ -43966,10 +43945,10 @@
           "method": "coordinates-name",
           "distanceM": 25,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:59:20.236Z"
+          "matchedAt": "2026-12-18T17:59:42.749Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:59:20.236Z",
+        "fetchedAt": "2026-12-18T17:59:42.749Z",
         "deal": null,
         "schedule": [],
         "cardOffers": [
@@ -44395,10 +44374,10 @@
           "method": "coordinates-name",
           "distanceM": 44,
           "nameScore": 0.5,
-          "matchedAt": "2026-12-18T09:59:52.591Z"
+          "matchedAt": "2026-12-18T18:00:18.598Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:59:52.591Z",
+        "fetchedAt": "2026-12-18T18:00:18.598Z",
         "deal": {
           "title": "Reserve Now",
           "on": "on pre-booking",
@@ -44804,10 +44783,10 @@
           "method": "coordinates-name",
           "distanceM": 7,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:50:18.640Z"
+          "matchedAt": "2026-12-18T17:50:18.577Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:50:18.640Z",
+        "fetchedAt": "2026-12-18T17:50:18.577Z",
         "deal": {
           "title": "Flat 50% Off on Total Bill",
           "on": "on pre-booking",
@@ -45210,10 +45189,10 @@
           "method": "coordinates-name",
           "distanceM": 165,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:57:16.507Z"
+          "matchedAt": "2026-12-18T17:57:25.078Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:57:16.507Z",
+        "fetchedAt": "2026-12-18T17:57:25.078Z",
         "deal": {
           "title": "Flat 25% off on Total Bill",
           "on": "on pre-booking",
@@ -46122,10 +46101,10 @@
           "method": "coordinates-name",
           "distanceM": 2,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:57:33.804Z"
+          "matchedAt": "2026-12-18T17:57:38.868Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:57:33.804Z",
+        "fetchedAt": "2026-12-18T17:57:38.868Z",
         "deal": {
           "title": "Reserve Now",
           "on": "on pre-booking",
@@ -46348,10 +46327,10 @@
           "method": "coordinates-name",
           "distanceM": 11,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:50:30.577Z"
+          "matchedAt": "2026-12-18T17:50:29.201Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:50:30.577Z",
+        "fetchedAt": "2026-12-18T17:50:29.201Z",
         "deal": {
           "title": "Flat 15% Off On Total Bill",
           "on": "on pre-booking",
@@ -46638,10 +46617,10 @@
           "method": "coordinates-name",
           "distanceM": 11,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:58:04.428Z"
+          "matchedAt": "2026-12-18T17:58:17.040Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:58:04.428Z",
+        "fetchedAt": "2026-12-18T17:58:17.040Z",
         "deal": {
           "title": "Flat 15% Off on Total Bill",
           "on": "on pre-booking",
@@ -46886,10 +46865,10 @@
           "method": "coordinates-name",
           "distanceM": 4,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:57:47.314Z"
+          "matchedAt": "2026-12-18T17:57:56.820Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:57:47.314Z",
+        "fetchedAt": "2026-12-18T17:57:56.820Z",
         "deal": {
           "title": "Flat 30% off on Total Bill",
           "on": "on pre-booking",
@@ -47149,10 +47128,10 @@
           "method": "coordinates-name",
           "distanceM": 24,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:59:09.548Z"
+          "matchedAt": "2026-12-18T17:59:34.184Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:59:09.548Z",
+        "fetchedAt": "2026-12-18T17:59:34.184Z",
         "deal": null,
         "schedule": [],
         "cardOffers": [
@@ -47375,10 +47354,10 @@
           "method": "coordinates-name",
           "distanceM": 1,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:52:13.798Z"
+          "matchedAt": "2026-12-18T17:52:12.483Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:52:13.798Z",
+        "fetchedAt": "2026-12-18T17:52:12.483Z",
         "deal": {
           "title": "Flat 35% off on Total Bill",
           "on": "on pre-booking",
@@ -47638,10 +47617,10 @@
           "method": "coordinates-name",
           "distanceM": 11,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:51:46.668Z"
+          "matchedAt": "2026-12-18T17:51:45.619Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:51:46.668Z",
+        "fetchedAt": "2026-12-18T17:51:45.619Z",
         "deal": {
           "title": "Flat 10% off on Total Bill",
           "on": "on pre-booking",
@@ -47938,10 +47917,10 @@
           "method": "coordinates-name",
           "distanceM": 16,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:59:05.603Z"
+          "matchedAt": "2026-12-18T17:59:29.939Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:59:05.603Z",
+        "fetchedAt": "2026-12-18T17:59:29.939Z",
         "deal": null,
         "schedule": [],
         "cardOffers": [
@@ -48156,10 +48135,10 @@
           "method": "coordinates-name",
           "distanceM": 25,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:55:25.166Z"
+          "matchedAt": "2026-12-18T17:55:34.565Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:55:25.166Z",
+        "fetchedAt": "2026-12-18T17:55:34.565Z",
         "deal": {
           "title": "Flat 15% Off on Total Bill",
           "on": "on pre-booking",
@@ -48640,10 +48619,10 @@
           "method": "coordinates-name",
           "distanceM": 4,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:52:19.306Z"
+          "matchedAt": "2026-12-18T17:52:18.888Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:52:19.306Z",
+        "fetchedAt": "2026-12-18T17:52:18.888Z",
         "deal": {
           "title": "Flat 25% off on Total Bill",
           "on": "on pre-booking",
@@ -48994,10 +48973,10 @@
           "method": "coordinates-name",
           "distanceM": 9,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:59:12.881Z"
+          "matchedAt": "2026-12-18T17:59:36.422Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:59:12.881Z",
+        "fetchedAt": "2026-12-18T17:59:36.422Z",
         "deal": null,
         "schedule": [],
         "cardOffers": [
@@ -52708,10 +52687,10 @@
           "method": "coordinates-name",
           "distanceM": 2,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:51:27.973Z"
+          "matchedAt": "2026-12-18T17:51:27.378Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:51:27.973Z",
+        "fetchedAt": "2026-12-18T17:51:27.378Z",
         "deal": {
           "title": "Flat 10% off on total bill",
           "on": "on pre-booking",
@@ -55623,10 +55602,10 @@
           "method": "coordinates-name",
           "distanceM": 6,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:59:48.610Z"
+          "matchedAt": "2026-12-18T18:00:14.704Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:59:48.610Z",
+        "fetchedAt": "2026-12-18T18:00:14.704Z",
         "deal": {
           "title": "Flat 50% off on total bill",
           "on": "on walk-in",
@@ -57623,10 +57602,10 @@
           "method": "coordinates-name",
           "distanceM": 20,
           "nameScore": 0.5,
-          "matchedAt": "2026-12-18T09:56:12.694Z"
+          "matchedAt": "2026-12-18T17:56:23.079Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:56:12.694Z",
+        "fetchedAt": "2026-12-18T17:56:23.079Z",
         "deal": {
           "title": "Flat 25% off on total bill",
           "on": "on walk-in",
@@ -58343,10 +58322,10 @@
           "method": "coordinates-name",
           "distanceM": 6,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:50:45.034Z"
+          "matchedAt": "2026-12-18T17:50:43.460Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:50:45.034Z",
+        "fetchedAt": "2026-12-18T17:50:43.460Z",
         "deal": {
           "title": "Flat 10% off on Food Bill",
           "on": "on pre-booking",
@@ -59974,10 +59953,10 @@
           "method": "coordinates-name",
           "distanceM": 2,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:58:03.327Z"
+          "matchedAt": "2026-12-18T17:58:15.754Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:58:03.327Z",
+        "fetchedAt": "2026-12-18T17:58:15.754Z",
         "deal": {
           "title": "Flat 15% Off on Total Bill",
           "on": "on pre-booking",
@@ -65546,10 +65525,10 @@
           "method": "coordinates-name",
           "distanceM": 15,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:58:06.406Z"
+          "matchedAt": "2026-12-18T17:58:19.418Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:58:06.406Z",
+        "fetchedAt": "2026-12-18T17:58:19.418Z",
         "deal": {
           "title": "Flat 25% off on Total Bill",
           "on": "on pre-booking",
@@ -66735,10 +66714,10 @@
           "method": "coordinates-name",
           "distanceM": 19,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:50:49.049Z"
+          "matchedAt": "2026-12-18T17:50:47.616Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:50:49.049Z",
+        "fetchedAt": "2026-12-18T17:50:47.616Z",
         "deal": {
           "title": "Flat 30% off on Total Bill",
           "on": "on pre-booking",
@@ -71076,10 +71055,10 @@
           "method": "coordinates-name",
           "distanceM": 31,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:57:42.203Z"
+          "matchedAt": "2026-12-18T17:57:51.266Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:57:42.203Z",
+        "fetchedAt": "2026-12-18T17:57:51.266Z",
         "deal": {
           "title": "Reserve Now",
           "on": "on pre-booking",
@@ -71892,10 +71871,10 @@
           "method": "coordinates-name",
           "distanceM": 2,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:49:44.150Z"
+          "matchedAt": "2026-12-18T17:49:44.378Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:49:44.150Z",
+        "fetchedAt": "2026-12-18T17:49:44.378Z",
         "deal": {
           "title": "Reserve Now",
           "on": "on pre-booking",
@@ -75699,10 +75678,10 @@
           "method": "coordinates-name",
           "distanceM": 0,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:50:50.400Z"
+          "matchedAt": "2026-12-18T17:50:49.746Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:50:50.400Z",
+        "fetchedAt": "2026-12-18T17:50:49.746Z",
         "deal": null,
         "schedule": [],
         "cardOffers": [
@@ -76987,10 +76966,10 @@
           "method": "coordinates-name",
           "distanceM": 117,
           "nameScore": 0.5,
-          "matchedAt": "2026-12-18T09:59:35.737Z"
+          "matchedAt": "2026-12-18T18:00:00.031Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:59:35.737Z",
+        "fetchedAt": "2026-12-18T18:00:00.031Z",
         "deal": null,
         "schedule": [],
         "cardOffers": [
@@ -79924,10 +79903,10 @@
           "method": "coordinates-name",
           "distanceM": 159,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:57:38.955Z"
+          "matchedAt": "2026-12-18T17:57:47.079Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:57:38.955Z",
+        "fetchedAt": "2026-12-18T17:57:47.079Z",
         "deal": {
           "title": "Reserve Now",
           "on": "on pre-booking",
@@ -80175,10 +80154,10 @@
           "method": "coordinates-name",
           "distanceM": 63,
           "nameScore": 0.5,
-          "matchedAt": "2026-12-18T09:58:08.671Z"
+          "matchedAt": "2026-12-18T17:58:22.776Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:58:08.671Z",
+        "fetchedAt": "2026-12-18T17:58:22.776Z",
         "deal": {
           "title": "Flat 10% Off On Total Bill",
           "on": "on pre-booking",
@@ -86521,10 +86500,10 @@
           "method": "coordinates-name",
           "distanceM": 0,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:55:38.742Z"
+          "matchedAt": "2026-12-18T17:55:48.878Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:55:38.742Z",
+        "fetchedAt": "2026-12-18T17:55:48.878Z",
         "deal": null,
         "schedule": [
           {
@@ -86999,10 +86978,10 @@
           "method": "coordinates-name",
           "distanceM": 4,
           "nameScore": 0.5,
-          "matchedAt": "2026-12-18T09:50:32.029Z"
+          "matchedAt": "2026-12-18T17:50:31.191Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:50:32.029Z",
+        "fetchedAt": "2026-12-18T17:50:31.191Z",
         "deal": {
           "title": "Flat 15% off on Total Bill",
           "on": "on pre-booking",
@@ -88930,10 +88909,10 @@
           "method": "coordinates-name",
           "distanceM": 91,
           "nameScore": 0.5,
-          "matchedAt": "2026-12-18T09:56:25.337Z"
+          "matchedAt": "2026-12-18T17:56:35.551Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:56:25.338Z",
+        "fetchedAt": "2026-12-18T17:56:35.551Z",
         "deal": {
           "title": "Flat 25% off on total bill",
           "on": "on walk-in",
@@ -89146,10 +89125,10 @@
           "method": "coordinates-name",
           "distanceM": 214,
           "nameScore": 0.667,
-          "matchedAt": "2026-12-18T09:56:36.876Z"
+          "matchedAt": "2026-12-18T17:56:47.212Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:56:36.876Z",
+        "fetchedAt": "2026-12-18T17:56:47.212Z",
         "deal": {
           "title": "Flat 15% Off on Total Bill",
           "on": "on pre-booking",
@@ -89392,10 +89371,10 @@
           "method": "coordinates-name",
           "distanceM": 13,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:57:23.263Z"
+          "matchedAt": "2026-12-18T17:57:30.530Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:57:23.263Z",
+        "fetchedAt": "2026-12-18T17:57:30.530Z",
         "deal": {
           "title": "Flat 30% off on Total Bill",
           "on": "on pre-booking",
@@ -89648,10 +89627,10 @@
           "method": "coordinates-name",
           "distanceM": 68,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:57:29.317Z"
+          "matchedAt": "2026-12-18T17:57:35.471Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:57:29.317Z",
+        "fetchedAt": "2026-12-18T17:57:35.471Z",
         "deal": {
           "title": "Flat 10% Off On Total Bill",
           "on": "on pre-booking",
@@ -89900,10 +89879,10 @@
           "method": "coordinates-name",
           "distanceM": 9,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:57:37.834Z"
+          "matchedAt": "2026-12-18T17:57:45.029Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:57:37.834Z",
+        "fetchedAt": "2026-12-18T17:57:45.029Z",
         "deal": {
           "title": "Reserve Now",
           "on": "on pre-booking",
@@ -90135,10 +90114,10 @@
           "method": "coordinates-name",
           "distanceM": 6,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:57:43.629Z"
+          "matchedAt": "2026-12-18T17:57:53.263Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:57:43.629Z",
+        "fetchedAt": "2026-12-18T17:57:53.263Z",
         "deal": {
           "title": "Reserve Now",
           "on": "on pre-booking",
@@ -90402,10 +90381,10 @@
           "method": "coordinates-name",
           "distanceM": 17,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:57:49.982Z"
+          "matchedAt": "2026-12-18T17:58:00.899Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:57:49.982Z",
+        "fetchedAt": "2026-12-18T17:58:00.899Z",
         "deal": {
           "title": "Flat 30% off on Total Bill",
           "on": "on pre-booking",
@@ -90665,10 +90644,10 @@
           "method": "coordinates-name",
           "distanceM": 7,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:57:48.687Z"
+          "matchedAt": "2026-12-18T17:57:58.922Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:57:48.687Z",
+        "fetchedAt": "2026-12-18T17:57:58.922Z",
         "deal": {
           "title": "Flat 30% off on Total Bill",
           "on": "on pre-booking",
@@ -90928,10 +90907,10 @@
           "method": "coordinates-name",
           "distanceM": 1,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:57:53.236Z"
+          "matchedAt": "2026-12-18T17:58:04.965Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:57:53.236Z",
+        "fetchedAt": "2026-12-18T17:58:04.965Z",
         "deal": {
           "title": "Flat 35% off on Total Bill",
           "on": "on pre-booking",
@@ -91208,10 +91187,10 @@
           "method": "coordinates-name",
           "distanceM": 8,
           "nameScore": 0.75,
-          "matchedAt": "2026-12-18T09:58:07.499Z"
+          "matchedAt": "2026-12-18T17:58:21.426Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:58:07.499Z",
+        "fetchedAt": "2026-12-18T17:58:21.426Z",
         "deal": {
           "title": "Reserve Now",
           "on": "on pre-booking",
@@ -91443,10 +91422,10 @@
           "method": "coordinates-name",
           "distanceM": 3,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:59:03.534Z"
+          "matchedAt": "2026-12-18T17:59:28.461Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:59:03.534Z",
+        "fetchedAt": "2026-12-18T17:59:28.461Z",
         "deal": null,
         "schedule": [],
         "cardOffers": [
@@ -91636,10 +91615,10 @@
           "method": "coordinates-name",
           "distanceM": 11,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:59:07.521Z"
+          "matchedAt": "2026-12-18T17:59:32.092Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:59:07.521Z",
+        "fetchedAt": "2026-12-18T17:59:32.092Z",
         "deal": null,
         "schedule": [],
         "cardOffers": [
@@ -91829,10 +91808,10 @@
           "method": "coordinates-name",
           "distanceM": 5,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:59:16.127Z"
+          "matchedAt": "2026-12-18T17:59:39.694Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:59:16.127Z",
+        "fetchedAt": "2026-12-18T17:59:39.694Z",
         "deal": {
           "title": "Reserve Now",
           "on": "on pre-booking",
@@ -92024,10 +92003,10 @@
           "method": "coordinates-name",
           "distanceM": 164,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:59:15.007Z"
+          "matchedAt": "2026-12-18T17:59:38.395Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:59:15.007Z",
+        "fetchedAt": "2026-12-18T17:59:38.395Z",
         "deal": null,
         "schedule": [],
         "cardOffers": [
@@ -92217,10 +92196,10 @@
           "method": "coordinates-name",
           "distanceM": 9,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:59:18.184Z"
+          "matchedAt": "2026-12-18T17:59:40.818Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:59:18.184Z",
+        "fetchedAt": "2026-12-18T17:59:40.818Z",
         "deal": null,
         "schedule": [],
         "cardOffers": [
@@ -92376,10 +92355,10 @@
           "method": "coordinates-name",
           "distanceM": 57,
           "nameScore": 0.5,
-          "matchedAt": "2026-12-18T09:59:57.687Z"
+          "matchedAt": "2026-12-18T18:00:22.596Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:59:57.687Z",
+        "fetchedAt": "2026-12-18T18:00:22.596Z",
         "deal": {
           "title": "Reserve Now",
           "on": "on pre-booking",
@@ -92660,10 +92639,10 @@
           "method": "coordinates-name",
           "distanceM": 0,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:53:29.179Z"
+          "matchedAt": "2026-12-18T17:53:29.012Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:53:29.179Z",
+        "fetchedAt": "2026-12-18T17:53:29.012Z",
         "deal": {
           "title": "Flat 30% off on Total Bill",
           "on": "on pre-booking",
@@ -92923,10 +92902,10 @@
           "method": "coordinates-name",
           "distanceM": 2,
           "nameScore": 0.5,
-          "matchedAt": "2026-12-18T09:56:27.269Z"
+          "matchedAt": "2026-12-18T17:56:37.617Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:56:27.269Z",
+        "fetchedAt": "2026-12-18T17:56:37.617Z",
         "deal": {
           "title": "Flat 25% off on total bill",
           "on": "on walk-in",
@@ -93118,10 +93097,10 @@
           "method": "coordinates-name",
           "distanceM": 11,
           "nameScore": 0.5,
-          "matchedAt": "2026-12-18T09:53:11.556Z"
+          "matchedAt": "2026-12-18T17:53:10.568Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:53:11.556Z",
+        "fetchedAt": "2026-12-18T17:53:10.568Z",
         "deal": {
           "title": "Flat 15% Off on Total Bill",
           "on": "on pre-booking",
@@ -93347,14 +93326,14 @@
           "method": "coordinates-name",
           "distanceM": 36,
           "nameScore": 0.667,
-          "matchedAt": "2026-12-18T09:51:53.891Z"
+          "matchedAt": "2026-12-18T17:51:53.283Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:51:53.891Z",
+        "fetchedAt": "2026-12-18T17:51:53.283Z",
         "deal": {
-          "title": "Flat 20% off on Total Bill",
+          "title": "Flat 15% Off on Total Bill",
           "on": "on pre-booking",
-          "pct": 20,
+          "pct": 15,
           "flat": null,
           "applicableNow": null,
           "allDay": true,
@@ -93372,23 +93351,6 @@
           "fee": 25
         },
         "schedule": [
-          {
-            "title": "Flat 20% off on Total Bill",
-            "mode": "prebook",
-            "days": [
-              0,
-              1,
-              2,
-              3,
-              4,
-              5,
-              6
-            ],
-            "fee": 25,
-            "pct": 20,
-            "flat": null,
-            "note": "Available on Mon-Sun with booking fee: ₹25"
-          },
           {
             "title": "Flat 15% Off on Total Bill",
             "mode": "prebook",
@@ -93543,7 +93505,7 @@
         "offers": [
           {
             "type": "FLAT",
-            "title": "Flat 20% off on Total Bill",
+            "title": "Flat 15% Off on Total Bill",
             "desc": "on pre-booking"
           },
           {
@@ -93593,10 +93555,10 @@
           "method": "coordinates-name",
           "distanceM": 11,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:53:18.784Z"
+          "matchedAt": "2026-12-18T17:53:19.068Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:53:18.784Z",
+        "fetchedAt": "2026-12-18T17:53:19.068Z",
         "deal": null,
         "schedule": [],
         "cardOffers": [
@@ -93764,10 +93726,10 @@
           "method": "coordinates-name",
           "distanceM": 0,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:49:42.601Z"
+          "matchedAt": "2026-12-18T17:49:42.356Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:49:42.601Z",
+        "fetchedAt": "2026-12-18T17:49:42.356Z",
         "deal": null,
         "schedule": [],
         "cardOffers": [
@@ -93917,10 +93879,10 @@
           "method": "coordinates-name",
           "distanceM": 89,
           "nameScore": 1,
-          "matchedAt": "2026-12-18T09:51:05.635Z"
+          "matchedAt": "2026-12-18T17:51:04.818Z"
         },
         "hasOffers": true,
-        "fetchedAt": "2026-12-18T09:51:05.635Z",
+        "fetchedAt": "2026-12-18T17:51:04.818Z",
         "deal": {
           "title": "Flat 10% off on total bill",
           "on": "on walk-in",
@@ -94113,16 +94075,16 @@
       "swiggy": null
     }
   },
-  "swiggyUpdatedAt": "2026-12-18T10:00:24.617Z",
+  "swiggyUpdatedAt": "2026-12-18T18:00:50.223Z",
   "coverage": {
     "updatedAt": "2026-10-28T00:51:22.990Z",
     "swiggyDiscovery": {
-      "discovered": 448,
-      "candidates": 362,
+      "discovered": 451,
+      "candidates": 365,
       "matched": 127,
-      "unmatched": 230,
+      "unmatched": 233,
       "rejectedMatches": 5,
-      "refreshedAt": "2026-12-18T10:00:24.617Z"
+      "refreshedAt": "2026-12-18T18:00:50.223Z"
     },
     "districtDiscovery": {
       "mode": "active",
@@ -94140,7 +94102,7 @@
     },
     "discovered": {
       "district": 17883,
-      "swiggy": 448
+      "swiggy": 451
     },
     "matched": {
       "district": 1201,
@@ -94158,7 +94120,7 @@
     },
     "unmatched": {
       "district": 10,
-      "swiggy": 230
+      "swiggy": 233
     },
     "rejectedMatches": {
       "district": 39,
