@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T18:00:50.223Z",
+  "updatedAt": "2026-12-18T22:20:40.974Z",
   "district": [
     {
       "id": "ChIJ68V1WOeZyzsRGbwjHr7a30k",
@@ -991,8 +991,10 @@
       "id": "942202",
       "name": "Wander Shawarma And Momo",
       "locality": "Nizampet",
+      "lat": 17.506109,
+      "lng": 78.385682,
       "url": "https://www.swiggy.com/restaurants/hyderabad/nizampet/wander-shawarma-and-momo-942202/dineout",
-      "reason": "missing-coordinates"
+      "reason": "no-strict-coordinate-name-match"
     },
     {
       "id": "1194907",
@@ -2222,8 +2224,10 @@
       "id": "24615",
       "name": "Domino's Pizza",
       "locality": "Jubilee Hills",
+      "lat": 17.430888844564095,
+      "lng": 78.42107567055227,
       "url": "https://www.swiggy.com/restaurants/hyderabad/jubilee-hills/dominos-pizza-24615/dineout",
-      "reason": "missing-coordinates"
+      "reason": "no-strict-coordinate-name-match"
     },
     {
       "id": "856944",
