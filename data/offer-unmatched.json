@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:45:16.178Z",
+  "updatedAt": "2026-12-24T10:46:08.138Z",
   "district": [
     {
       "id": "ChIJ68V1WOeZyzsRGbwjHr7a30k",
@@ -457,15 +457,6 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "760411",
-      "name": "The Palm Banjara",
-      "locality": "Banjara Hills",
-      "lat": 17.42388,
-      "lng": 78.424736,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/banjara-hills/the-palm-banjara-760411/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
       "id": "1340867",
       "name": "Qaffeine Bistro",
       "locality": "Banjara Hills",
@@ -473,6 +464,15 @@
       "lng": 78.44306874,
       "url": "https://www.swiggy.com/restaurants/hyderabad/banjara-hills/qaffeine-bistro-1340867/dineout",
       "reason": "ambiguous-branch"
+    },
+    {
+      "id": "760411",
+      "name": "The Palm Banjara",
+      "locality": "Banjara Hills",
+      "lat": 17.42388,
+      "lng": 78.424736,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/banjara-hills/the-palm-banjara-760411/dineout",
+      "reason": "no-strict-coordinate-name-match"
     },
     {
       "id": "977395",
@@ -544,6 +544,15 @@
       "lat": 17.435764,
       "lng": 78.394552,
       "url": "https://www.swiggy.com/restaurants/hyderabad/madhapur/kk-krishnas-kitchen-591458/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
+      "id": "1432137",
+      "name": "Kshana Coffee",
+      "locality": "Madhapur",
+      "lat": 17.4338225,
+      "lng": 78.3880595,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/madhapur/kshana-coffee-1432137/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -667,10 +676,8 @@
       "id": "855083",
       "name": "Telugu Aromas",
       "locality": "Kompally",
-      "lat": 17.527327,
-      "lng": 78.484557,
       "url": "https://www.swiggy.com/restaurants/hyderabad/kompally/telugu-aromas-855083/dineout",
-      "reason": "no-strict-coordinate-name-match"
+      "reason": "missing-coordinates"
     },
     {
       "id": "1315558",
@@ -706,15 +713,6 @@
       "lat": 17.5116367,
       "lng": 78.47902669999999,
       "url": "https://www.swiggy.com/restaurants/hyderabad/kompally/abs-absolute-barbecues-1213992/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
-      "id": "779430",
-      "name": "Hotel Shubham Celebrations",
-      "locality": "Kompally",
-      "lat": 17.5136471476873,
-      "lng": 78.4792441496358,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/kompally/hotel-shubham-celebrations-779430/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -934,21 +932,21 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "918754",
-      "name": "Leon's - Burgers & Wings (Leon Grill)",
-      "locality": "Nizampet",
-      "lat": 17.519937499999997,
-      "lng": 78.39613758251485,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/nizampet/leons-burgers-and-wings-leon-grill--918754/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
       "id": "55104",
       "name": "Sandwich Eatery",
       "locality": "Nizampet",
       "lat": 17.513714,
       "lng": 78.38391200000001,
       "url": "https://www.swiggy.com/restaurants/hyderabad/nizampet/sandwich-eatery-55104/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
+      "id": "918754",
+      "name": "Leon's - Burgers & Wings (Leon Grill)",
+      "locality": "Nizampet",
+      "lat": 17.519937499999997,
+      "lng": 78.39613758251485,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/nizampet/leons-burgers-and-wings-leon-grill--918754/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -970,21 +968,21 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "655386",
-      "name": "Bay Lav Fod",
-      "locality": "Yapral Kowkoor",
-      "lat": 17.47904,
-      "lng": 78.537393,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/yapral-kowkoor/bay-lav-fod-655386/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
       "id": "250500",
       "name": "Samosa Singh",
       "locality": "Yapral Kowkoor",
       "lat": 17.4799631,
       "lng": 78.5573213,
       "url": "https://www.swiggy.com/restaurants/hyderabad/yapral-kowkoor/samosa-singh-250500/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
+      "id": "655386",
+      "name": "Bay Lav Fod",
+      "locality": "Yapral Kowkoor",
+      "lat": 17.47904,
+      "lng": 78.537393,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/yapral-kowkoor/bay-lav-fod-655386/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -1321,30 +1319,21 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "382996",
-      "name": "The Nosh Bistro",
-      "locality": "Vanasthalipuram",
-      "lat": 17.33704,
-      "lng": 78.56964,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/vanasthalipuram/the-nosh-bistro-382996/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
-      "id": "1148599",
-      "name": "Lunar Loft Cafe and Kitchen",
-      "locality": "Vanasthalipuram",
-      "lat": 17.32075,
-      "lng": 78.5601111,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/vanasthalipuram/lunar-loft-cafe-and-kitchen-1148599/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
       "id": "654603",
       "name": "Maryada Rammana Restaurant",
       "locality": "Vanasthalipuram",
       "lat": 17.342865,
       "lng": 78.547997,
       "url": "https://www.swiggy.com/restaurants/hyderabad/vanasthalipuram/maryada-rammana-restaurant-654603/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
+      "id": "382996",
+      "name": "The Nosh Bistro",
+      "locality": "Vanasthalipuram",
+      "lat": 17.33704,
+      "lng": 78.56964,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/vanasthalipuram/the-nosh-bistro-382996/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -1516,15 +1505,6 @@
       "lat": 17.4241075,
       "lng": 78.3939137,
       "url": "https://www.swiggy.com/restaurants/hyderabad/serlingampally/pause-coffee-1501520/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
-      "id": "1432137",
-      "name": "Kshana Coffee",
-      "locality": "Madhapur",
-      "lat": 17.4338225,
-      "lng": 78.3880595,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/madhapur/kshana-coffee-1432137/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -1924,21 +1904,21 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "734963",
-      "name": "Churrolto",
-      "locality": "Banjara Hills",
-      "lat": 17.421246,
-      "lng": 78.447569,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/banjara-hills/churrolto-734963/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
       "id": "268704",
       "name": "Churrolto",
       "locality": "Banjara Hills",
       "lat": 17.420409,
       "lng": 78.447007,
       "url": "https://www.swiggy.com/restaurants/hyderabad/banjara-hills/churrolto-268704/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
+      "id": "734963",
+      "name": "Churrolto",
+      "locality": "Banjara Hills",
+      "lat": 17.421246,
+      "lng": 78.447569,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/banjara-hills/churrolto-734963/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
