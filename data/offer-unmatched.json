@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T01:38:43.010Z",
+  "updatedAt": "2026-12-25T10:59:26.699Z",
   "district": [
     {
       "id": "ChIJ68V1WOeZyzsRGbwjHr7a30k",
@@ -457,15 +457,6 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "1340867",
-      "name": "Qaffeine Bistro",
-      "locality": "Banjara Hills",
-      "lat": 17.41580057,
-      "lng": 78.44306874,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/banjara-hills/qaffeine-bistro-1340867/dineout",
-      "reason": "ambiguous-branch"
-    },
-    {
       "id": "760411",
       "name": "The Palm Banjara",
       "locality": "Banjara Hills",
@@ -482,6 +473,15 @@
       "lng": 78.422444,
       "url": "https://www.swiggy.com/restaurants/hyderabad/banjara-hills/the-chocolate-room-cafe-and-lounge-977395/dineout",
       "reason": "no-strict-coordinate-name-match"
+    },
+    {
+      "id": "1340867",
+      "name": "Qaffeine Bistro",
+      "locality": "Banjara Hills",
+      "lat": 17.41580057,
+      "lng": 78.44306874,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/banjara-hills/qaffeine-bistro-1340867/dineout",
+      "reason": "ambiguous-branch"
     },
     {
       "id": "844508",
@@ -592,6 +592,15 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
+      "id": "860905",
+      "name": "Starbucks Coffee",
+      "locality": "Kondapur",
+      "lat": 17.4653786,
+      "lng": 78.347957,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/kondapur/starbucks-coffee-860905/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
       "id": "28775",
       "name": "Domino's Pizza",
       "locality": "Secunderabad",
@@ -607,15 +616,6 @@
       "lat": 17.4632464,
       "lng": 78.5606098,
       "url": "https://www.swiggy.com/restaurants/hyderabad/secunderabad/royal-express-1398032/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
-      "id": "1113088",
-      "name": "Sha Sha Shandaar Shawarma",
-      "locality": "Secunderabad",
-      "lat": 17.4668637,
-      "lng": 78.49391709999999,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/secunderabad/sha-sha-shandaar-shawarma-1113088/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -643,6 +643,15 @@
       "lat": 17.4403625,
       "lng": 78.4819219,
       "url": "https://www.swiggy.com/restaurants/hyderabad/secunderabad/son-of-swaad-1372207/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
+      "id": "1113088",
+      "name": "Sha Sha Shandaar Shawarma",
+      "locality": "Secunderabad",
+      "lat": 17.4668637,
+      "lng": 78.49391709999999,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/secunderabad/sha-sha-shandaar-shawarma-1113088/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -685,8 +694,10 @@
       "id": "1315557",
       "name": "Mayabazar Restaurant",
       "locality": "Kompally",
+      "lat": 17.5318998,
+      "lng": 78.48777079999999,
       "url": "https://www.swiggy.com/restaurants/hyderabad/kompally/mayabazar-restaurant-1315557/dineout",
-      "reason": "missing-coordinates"
+      "reason": "no-strict-coordinate-name-match"
     },
     {
       "id": "855083",
@@ -761,6 +772,15 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
+      "id": "664394",
+      "name": "Mana Cafe",
+      "locality": "Manikonda",
+      "lat": 17.4111693,
+      "lng": 78.3853683,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/manikonda/mana-cafe-664394/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
       "id": "1445298",
       "name": "Starbucks Coffee",
       "locality": "Manikonda",
@@ -770,12 +790,12 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "664394",
-      "name": "Mana Cafe",
+      "id": "583861",
+      "name": "Kadapa Kushka",
       "locality": "Manikonda",
-      "lat": 17.4111693,
-      "lng": 78.3853683,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/manikonda/mana-cafe-664394/dineout",
+      "lat": 17.4119334,
+      "lng": 78.3870733,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/manikonda/kadapa-kushka-583861/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -869,21 +889,21 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "588063",
-      "name": "Harry's- The Pub",
-      "locality": "Ameerpet",
-      "lat": 17.436509,
-      "lng": 78.446436,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/ameerpet/harrys-the-pub-588063/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
       "id": "3287",
       "name": "Hotel Sitara Family Dining Multicuisine Restaurant",
       "locality": "Ameerpet",
       "lat": 17.4310208814658,
       "lng": 78.4477776026035,
       "url": "https://www.swiggy.com/restaurants/hyderabad/ameerpet/hotel-sitara-family-dining-multicuisine-restaurant-3287/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
+      "id": "588063",
+      "name": "Harry's- The Pub",
+      "locality": "Ameerpet",
+      "lat": 17.436509,
+      "lng": 78.446436,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/ameerpet/harrys-the-pub-588063/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -950,21 +970,21 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "55104",
-      "name": "Sandwich Eatery",
-      "locality": "Nizampet",
-      "lat": 17.513714,
-      "lng": 78.38391200000001,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/nizampet/sandwich-eatery-55104/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
       "id": "918754",
       "name": "Leon's - Burgers & Wings (Leon Grill)",
       "locality": "Nizampet",
       "lat": 17.519937499999997,
       "lng": 78.39613758251485,
       "url": "https://www.swiggy.com/restaurants/hyderabad/nizampet/leons-burgers-and-wings-leon-grill--918754/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
+      "id": "55104",
+      "name": "Sandwich Eatery",
+      "locality": "Nizampet",
+      "lat": 17.513714,
+      "lng": 78.38391200000001,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/nizampet/sandwich-eatery-55104/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -986,21 +1006,21 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "250500",
-      "name": "Samosa Singh",
-      "locality": "Yapral Kowkoor",
-      "lat": 17.4799631,
-      "lng": 78.5573213,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/yapral-kowkoor/samosa-singh-250500/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
       "id": "655386",
       "name": "Bay Lav Fod",
       "locality": "Yapral Kowkoor",
       "lat": 17.47904,
       "lng": 78.537393,
       "url": "https://www.swiggy.com/restaurants/hyderabad/yapral-kowkoor/bay-lav-fod-655386/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
+      "id": "250500",
+      "name": "Samosa Singh",
+      "locality": "Yapral Kowkoor",
+      "lat": 17.4799631,
+      "lng": 78.5573213,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/yapral-kowkoor/samosa-singh-250500/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -1091,15 +1111,6 @@
       "lat": 17.3956556,
       "lng": 78.556148,
       "url": "https://www.swiggy.com/restaurants/hyderabad/uppal/fat-tiger-959513/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
-      "id": "405583",
-      "name": "Mandi Delight Arabian Restaurant",
-      "locality": "Uppal",
-      "lat": 17.41691,
-      "lng": 78.58531,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/uppal/mandi-delight-arabian-restaurant-405583/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -1328,15 +1339,6 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "676830",
-      "name": "99 Pancakes",
-      "locality": "Vanasthalipuram",
-      "lat": 17.34295358,
-      "lng": 78.5478778,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/vanasthalipuram/99-pancakes-676830/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
       "id": "654603",
       "name": "Maryada Rammana Restaurant",
       "locality": "Vanasthalipuram",
@@ -1352,6 +1354,15 @@
       "lat": 17.33704,
       "lng": 78.56964,
       "url": "https://www.swiggy.com/restaurants/hyderabad/vanasthalipuram/the-nosh-bistro-382996/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
+      "id": "1148599",
+      "name": "Lunar Loft Cafe and Kitchen",
+      "locality": "Vanasthalipuram",
+      "lat": 17.32075,
+      "lng": 78.5601111,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/vanasthalipuram/lunar-loft-cafe-and-kitchen-1148599/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -1553,15 +1564,6 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "657667",
-      "name": "Casbah - The Westin Hyderabad Mindspace",
-      "locality": "Hitech City",
-      "lat": 17.442354,
-      "lng": 78.38179,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/hitech-city/casbah-the-westin-hyderabad-mindspace-657667/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
       "id": "486750",
       "name": " 7 Sisters - Road 12",
       "locality": "Banjara Hills",
@@ -1607,21 +1609,21 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "300363",
-      "name": "Barbeque Nation",
-      "locality": "Banjara Hills",
-      "lat": 17.415231,
-      "lng": 78.450305,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/banjara-hills/barbeque-nation-300363/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
       "id": "300355",
       "name": "Barbeque Nation",
       "locality": "Kukatpally",
       "lat": 17.48346372,
       "lng": 78.38888018,
       "url": "https://www.swiggy.com/restaurants/hyderabad/kukatpally/barbeque-nation-300355/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
+      "id": "300363",
+      "name": "Barbeque Nation",
+      "locality": "Banjara Hills",
+      "lat": 17.415231,
+      "lng": 78.450305,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/banjara-hills/barbeque-nation-300363/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -2093,6 +2095,15 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
+      "id": "911422",
+      "name": "LA PINOZ PIZZA ",
+      "locality": "Nallagandla",
+      "lat": 17.469588,
+      "lng": 78.309749,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/nallagandla/la-pinoz-pizza-911422/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
       "id": "469894",
       "name": "La Pino'z Pizza",
       "locality": "L B Nagar",
@@ -2108,15 +2119,6 @@
       "lat": 17.401472,
       "lng": 78.545222,
       "url": "https://www.swiggy.com/restaurants/hyderabad/ramanthapur/la-pinoz-pizza-516615/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
-      "id": "911422",
-      "name": "LA PINOZ PIZZA ",
-      "locality": "Nallagandla",
-      "lat": 17.469588,
-      "lng": 78.309749,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/nallagandla/la-pinoz-pizza-911422/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -2246,21 +2248,21 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "208191",
-      "name": "Pizza Hut",
-      "locality": "Manikonda",
-      "lat": 17.4069406186964,
-      "lng": 78.3835724208374,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/manikonda/pizza-hut-208191/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
       "id": "10492",
       "name": "Pizza Hut",
       "locality": "Madhapur",
       "lat": 17.4456112146493,
       "lng": 78.3861104546808,
       "url": "https://www.swiggy.com/restaurants/hyderabad/madhapur/pizza-hut-10492/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
+      "id": "208191",
+      "name": "Pizza Hut",
+      "locality": "Manikonda",
+      "lat": 17.4069406186964,
+      "lng": 78.3835724208374,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/manikonda/pizza-hut-208191/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -2345,21 +2347,21 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "289585",
-      "name": "Cafe Coffee Day",
-      "locality": "Panjagutta",
-      "lat": 17.42917616,
-      "lng": 78.45009148,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/panjagutta/cafe-coffee-day-289585/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
       "id": "18791",
       "name": "Cafe Coffee Day",
       "locality": "Sanjeeva Reddy Nagar",
       "lat": 17.44186317,
       "lng": 78.44693392,
       "url": "https://www.swiggy.com/restaurants/hyderabad/sanjeeva-reddy-nagar/cafe-coffee-day-18791/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
+      "id": "289585",
+      "name": "Cafe Coffee Day",
+      "locality": "Panjagutta",
+      "lat": 17.42917616,
+      "lng": 78.45009148,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/panjagutta/cafe-coffee-day-289585/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
