@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:19:36.989Z",
+  "updatedAt": "2026-12-30T23:55:27.980Z",
   "district": [
     {
       "id": "ChIJ68V1WOeZyzsRGbwjHr7a30k",
@@ -2179,8 +2179,10 @@
       "id": "24616",
       "name": "Domino's Pizza",
       "locality": "Jubilee Hills",
+      "lat": 17.438236,
+      "lng": 78.399336,
       "url": "https://www.swiggy.com/restaurants/hyderabad/jubilee-hills/dominos-pizza-24616/dineout",
-      "reason": "missing-coordinates"
+      "reason": "no-strict-coordinate-name-match"
     },
     {
       "id": "862070",
