@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:50:18.257Z",
+  "updatedAt": "2026-12-31T17:31:01.082Z",
   "district": [
     {
       "id": "ChIJ68V1WOeZyzsRGbwjHr7a30k",
@@ -358,15 +358,6 @@
   ],
   "swiggy": [
     {
-      "id": "345356",
-      "name": "45th Avenue",
-      "locality": "Jubilee Hills",
-      "lat": 17.4226497855783,
-      "lng": 78.4107289214858,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/jubilee-hills/45th-avenue-345356/dineout",
-      "reason": "ambiguous-branch"
-    },
-    {
       "id": "1488098",
       "name": "Koki Coffee & Co. - Reserve",
       "locality": "Jubilee Hills",
@@ -374,6 +365,15 @@
       "lng": 78.40852950000001,
       "url": "https://www.swiggy.com/restaurants/hyderabad/jubilee-hills/koki-coffee-and-co-reserve-1488098/dineout",
       "reason": "no-strict-coordinate-name-match"
+    },
+    {
+      "id": "345356",
+      "name": "45th Avenue",
+      "locality": "Jubilee Hills",
+      "lat": 17.4226497855783,
+      "lng": 78.4107289214858,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/jubilee-hills/45th-avenue-345356/dineout",
+      "reason": "ambiguous-branch"
     },
     {
       "id": "1035717",
@@ -601,6 +601,15 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
+      "id": "1068176",
+      "name": "Kake Di Hatti Kondapur",
+      "locality": "Kondapur",
+      "lat": 17.46990729,
+      "lng": 78.35972785,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/kondapur/kake-di-hatti-kondapur-1068176/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
       "id": "28775",
       "name": "Domino's Pizza",
       "locality": "Secunderabad",
@@ -739,10 +748,8 @@
       "id": "779430",
       "name": "Hotel Shubham Celebrations",
       "locality": "Kompally",
-      "lat": 17.5136471476873,
-      "lng": 78.4792441496358,
       "url": "https://www.swiggy.com/restaurants/hyderabad/kompally/hotel-shubham-celebrations-779430/dineout",
-      "reason": "no-strict-coordinate-name-match"
+      "reason": "missing-coordinates"
     },
     {
       "id": "954930",
@@ -754,21 +761,21 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "592354",
-      "name": "The Waffle Garden",
-      "locality": "Manikonda",
-      "lat": 17.406475,
-      "lng": 78.391324,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/manikonda/the-waffle-garden-592354/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
       "id": "583861",
       "name": "Kadapa Kushka",
       "locality": "Manikonda",
       "lat": 17.4119334,
       "lng": 78.3870733,
       "url": "https://www.swiggy.com/restaurants/hyderabad/manikonda/kadapa-kushka-583861/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
+      "id": "592354",
+      "name": "The Waffle Garden",
+      "locality": "Manikonda",
+      "lat": 17.406475,
+      "lng": 78.391324,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/manikonda/the-waffle-garden-592354/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -1006,12 +1013,12 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "1002903",
-      "name": "The Red Box",
+      "id": "55104",
+      "name": "Sandwich Eatery",
       "locality": "Nizampet",
-      "lat": 17.5192757611612,
-      "lng": 78.3779852973461,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/nizampet/the-red-box-1002903/dineout",
+      "lat": 17.513714,
+      "lng": 78.38391200000001,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/nizampet/sandwich-eatery-55104/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -1105,15 +1112,6 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "877654",
-      "name": "Sri Sampoorna Grand",
-      "locality": "Uppal",
-      "lat": 17.410155,
-      "lng": 78.604512,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/uppal/sri-sampoorna-grand-877654/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
       "id": "591847",
       "name": "Tulip Elite Bar ",
       "locality": "Uppal",
@@ -1129,6 +1127,15 @@
       "lat": 17.41016675,
       "lng": 78.58594878,
       "url": "https://www.swiggy.com/restaurants/hyderabad/uppal/the-palm-leaf-1246385/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
+      "id": "877654",
+      "name": "Sri Sampoorna Grand",
+      "locality": "Uppal",
+      "lat": 17.410155,
+      "lng": 78.604512,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/uppal/sri-sampoorna-grand-877654/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -1204,21 +1211,21 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "647254",
-      "name": "Tipsy Topsy Bakers",
-      "locality": "Mehdipatnam",
-      "lat": 17.394777,
-      "lng": 78.436453,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/mehdipatnam/tipsy-topsy-bakers-647254/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
       "id": "910798",
       "name": "Rahat Hotel",
       "locality": "Mehdipatnam",
       "lat": 17.3808875,
       "lng": 78.44801559999999,
       "url": "https://www.swiggy.com/restaurants/hyderabad/mehdipatnam/rahat-hotel-910798/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
+      "id": "647254",
+      "name": "Tipsy Topsy Bakers",
+      "locality": "Mehdipatnam",
+      "lat": 17.394777,
+      "lng": 78.436453,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/mehdipatnam/tipsy-topsy-bakers-647254/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -1321,15 +1328,6 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "1418791",
-      "name": "Zaatar Mandi Arabian Restaurant",
-      "locality": "Vanasthalipuram",
-      "lat": 17.3406618,
-      "lng": 78.56438729999999,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/vanasthalipuram/zaatar-mandi-arabian-restaurant-1418791/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
       "id": "1218509",
       "name": "AB's - Absolute Barbecues",
       "locality": "Vanasthalipuram",
@@ -1345,6 +1343,15 @@
       "lat": 17.3373609,
       "lng": 78.5700238,
       "url": "https://www.swiggy.com/restaurants/hyderabad/vanasthalipuram/mana-katha-cafe-and-restaurant-1217845/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
+      "id": "1418791",
+      "name": "Zaatar Mandi Arabian Restaurant",
+      "locality": "Vanasthalipuram",
+      "lat": 17.3406618,
+      "lng": 78.56438729999999,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/vanasthalipuram/zaatar-mandi-arabian-restaurant-1418791/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -1381,15 +1388,6 @@
       "lat": 17.33704,
       "lng": 78.56964,
       "url": "https://www.swiggy.com/restaurants/hyderabad/vanasthalipuram/the-nosh-bistro-382996/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
-      "id": "676830",
-      "name": "99 Pancakes",
-      "locality": "Vanasthalipuram",
-      "lat": 17.34295358,
-      "lng": 78.5478778,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/vanasthalipuram/99-pancakes-676830/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -1465,21 +1463,21 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "1487591",
-      "name": "Cafe Gulab",
-      "locality": "Kachiguda",
-      "lat": 17.389911,
-      "lng": 78.493298,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/kachiguda/cafe-gulab-1487591/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
       "id": "1490389",
       "name": "Dewaffle Cafe",
       "locality": "Kachiguda",
       "lat": 17.389907,
       "lng": 78.495273,
       "url": "https://www.swiggy.com/restaurants/hyderabad/kachiguda/dewaffle-cafe-1490389/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
+      "id": "1487591",
+      "name": "Cafe Gulab",
+      "locality": "Kachiguda",
+      "lat": 17.389911,
+      "lng": 78.493298,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/kachiguda/cafe-gulab-1487591/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -1573,21 +1571,21 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "929062",
-      "name": "Palapitta Ruchulu",
-      "locality": "Madhapur ",
-      "lat": 17.444026,
-      "lng": 78.386558,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/madhapur/palapitta-ruchulu-929062/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
       "id": "1464730",
       "name": "7 Sisters",
       "locality": "Jubilee Hills",
       "lat": 17.4281683,
       "lng": 78.41385269999999,
       "url": "https://www.swiggy.com/restaurants/hyderabad/jubilee-hills/7-sisters-1464730/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
+      "id": "929062",
+      "name": "Palapitta Ruchulu",
+      "locality": "Madhapur ",
+      "lat": 17.444026,
+      "lng": 78.386558,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/madhapur/palapitta-ruchulu-929062/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
@@ -1621,10 +1619,8 @@
       "id": "1135078",
       "name": "Barbeque Nation",
       "locality": "Hitech City",
-      "lat": 17.4350241,
-      "lng": 78.3826217,
       "url": "https://www.swiggy.com/restaurants/hyderabad/hitech-city/barbeque-nation-1135078/dineout",
-      "reason": "no-strict-coordinate-name-match"
+      "reason": "missing-coordinates"
     },
     {
       "id": "300353",
@@ -1843,15 +1839,6 @@
       "reason": "no-strict-coordinate-name-match"
     },
     {
-      "id": "181941",
-      "name": "Hotel Svm Grand",
-      "locality": "Koti",
-      "lat": 17.38544,
-      "lng": 78.48311067,
-      "url": "https://www.swiggy.com/restaurants/hyderabad/koti/hotel-svm-grand-181941/dineout",
-      "reason": "no-strict-coordinate-name-match"
-    },
-    {
       "id": "1429850",
       "name": "Hotel SVM Grand",
       "locality": "Kompally",
@@ -1867,6 +1854,15 @@
       "lat": 17.413258,
       "lng": 78.450441,
       "url": "https://www.swiggy.com/restaurants/hyderabad/banjara-hills/hotel-svm-grand-671185/dineout",
+      "reason": "no-strict-coordinate-name-match"
+    },
+    {
+      "id": "181941",
+      "name": "Hotel Svm Grand",
+      "locality": "Koti",
+      "lat": 17.38544,
+      "lng": 78.48311067,
+      "url": "https://www.swiggy.com/restaurants/hyderabad/koti/hotel-svm-grand-181941/dineout",
       "reason": "no-strict-coordinate-name-match"
     },
     {
